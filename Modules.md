@@ -1,0 +1,131 @@
+This is a list of small production ready modules that do one thing well for web servers.
+
+# Modules
+
+ - **[Routers](#routers)** - routes HTTP traffic to different handlers
+ - **[Request modules](#request)** - modules that do stuff with `req`
+ - **[Response modules](#response)** - modules that do stuff with `res`
+ - **[Route handlers](#route)** - modules that are route handlers, like static servers
+ - **[Templates](#templates)** - minimalist templating systems
+ - **[Sessions](#sessions)** - modules that associate sessions with a request
+ - **[Modules](#modules)** - general modules for web servers.
+
+<a name="routers"></a>
+## Routers
+
+### [routes](https://github.com/aaronblohowiak/routes.js)
+
+`routes` is the express.js router broken out into a standalone module. You can add route handlers and you
+can match an url on the router to get the right route handler
+
+### [routes-router](https://github.com/Raynos/routes-router)
+
+`routes-router` uses `routes` but creates a `function handler(req, res) {}` function that you can plug into
+your http server. It handles error handling (optionally with domains) & 404's for you by default. This is 
+for convenience. It's recommended you read the source code and write your own server request handler
+in your application.
+
+### [mapleTree](https://github.com/saambarati/mapleTree)
+
+An alternative router that is tree based and might be more efficient. It's also more flexible in how it 
+finds the correct route handler for any given url.
+
+### [http-methods](https://github.com/Raynos/http-methods)
+
+`http-methods` is like a router but instead of routing on `req.url` it routes on the `req.method`. You
+can easily create a single route handler that dispatches to different functions based on method.
+
+<a name="request"></a>
+## Request modules
+
+### [body](https://github.com/Raynos/body)
+
+A set of asynchronous functions that parses the body of out of a `req`. It can also parse form encoded & 
+json encoded bodies.
+
+### [cookies](https://github.com/jed/cookies)
+
+Read the cookies out of a `req`. Also has functionality to set cookies on the `res`.
+
+<a name="response"></a>
+## Response modules
+
+### [send-data](https://github.com/Raynos/send-data)
+
+Send different types of resources to the client, like json or error or html. This module will set the
+headers properly on your behalf.
+
+### [redirecter](https://github.com/Raynos/redirecter)
+
+Sends a proper HTTP redirect response to a `res`. 
+
+<a name="route"></a>
+## Route handlers
+
+### [st](https://github.com/isaacs/st)
+
+`st` is a static file handler. It's efficient and handles cache headers properly.
+
+### [serve-browserify](https://github.com/Raynos/serve-browserify)
+
+`serve-browserify` is like a static file handler for javascript files but will browserify those files
+transparently on the fly. Optionally handles caching & gzipping.
+
+### [npm-less](https://github.com/Raynos/npm-less)
+
+`npm-less` is like a static file handler for css files but will compile LESS files transparently on
+the fly. Optionally handles caching & gzipping.
+ 
+### [filed](https://github.com/mikeal/filed)
+
+`filed` is a streaming file handler. This allows you to serve streaming files with the correct HTTP
+headers without caching the files in memory.
+
+### [request](https://github.com/mikeal/request)
+
+`request` allows you to make HTTP client requests to other servers. You can use `request` in your web
+server to forward a HTTP response from a 3rd party server to your `res`
+
+<a name="templates"></a>
+## Templates
+
+### [hyperscript](https://github.com/dominictarr/hyperscript)
+
+`hyperscript` is an easy way to create templates in javascript. This allows you to use `require` for
+template inheritance and functions for template re-use. It's the simplest templating system that works
+as it's pure javascript.
+
+### [consolidate.js](https://github.com/visionmedia/consolidate.js/)
+
+`consolidate` is a large wrapper around many popular templating languages that exposes the same API
+for each templating language.
+
+<a name="sessions"></a>
+## Sessions
+
+### [redsess](https://github.com/isaacs/redsess)
+
+`redsess` is a redis backed session library. It creates an asynchronous session interface based upon
+a `req`/`res` pair. It will handle managing your session id & cookies for you.
+
+### [level-session](https://github.com/rvagg/level-session)
+
+`level-session` is a levelDB backed session library. It creates an asynchronous session interface 
+based upon a `req`/`res` pair. It will handle managing your session id & cookies for you.
+
+### [generic-session](https://github.com/rvagg/generic-session)
+
+`generic-session` is like `redsess` & `level-session` but has a `MemoryStore` interface for storing 
+sessions in memory. This is great for tests.
+
+<a name="modules"></a>
+## Modules
+
+### [config-chain](https://github.com/dominictarr/config-chain)
+
+`config-chain` makes it easy to load configuration from anywhere. This is a great way of setting up
+a cascading config system for your production web server.
+
+### [error](https://github.com/Raynos/error)
+
+`error` makes it easy to create re-usable errors that contain meta information about what went wrong.
