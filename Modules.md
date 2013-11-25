@@ -118,6 +118,11 @@ based upon a `req`/`res` pair. It will handle managing your session id & cookies
 `generic-session` is like `redsess` & `level-session` but has a `MemoryStore` interface for storing 
 sessions in memory. This is great for tests.
 
+### [pwd](https://npmjs.org/package/pwd)
+
+`pwd` is a module for hashing a password. The first hash will generate a salt for it. You can then verify
+the password a second time with the salt to check hashes. This is great for a `/login` & `/signup` flow.
+
 <a name="modules"></a>
 ## Modules
 
