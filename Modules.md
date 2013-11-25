@@ -41,7 +41,13 @@ can easily create a single route handler that dispatches to different functions 
 ### [body](https://github.com/Raynos/body)
 
 A set of asynchronous functions that parses the body of out of a `req`. It can also parse form encoded & 
-json encoded bodies.
+json encoded bodies. `body` will limit the amount of body parsing to 1MB by default to prevent buffer
+overflows.
+
+### [raw-body](https://github.com/stream-utils/raw-body)
+
+`raw-body` will parse the body of a readable stream as a `Buffer`. It has a limiting mechanism to limit
+the size of the body to prevent buffer overflows.
 
 ### [cookies](https://github.com/jed/cookies)
 
