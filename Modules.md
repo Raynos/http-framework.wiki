@@ -49,9 +49,10 @@ overflows.
 `raw-body` will parse the body of a readable stream as a `Buffer`. It has a limiting mechanism to limit
 the size of the body to prevent buffer overflows.
 
-### [cookies](https://github.com/jed/cookies)
+### [cookies](https://github.com/jed/cookies) and [keygrip](https://github.com/jed/keygrip)
 
-Read the cookies out of a `req`. Also has functionality to set cookies on the `res`.
+Read the cookies out of a `req`. Also has functionality to set cookies on the `res`. 
+Use cookies with keygrip for signing cookies using rotated credentials.
 
 <a name="response"></a>
 ## Response modules
