@@ -7,6 +7,7 @@ This is a list of small production ready modules that do one thing well for web 
  - **[Response modules](#response)** - modules that do stuff with `res`
  - **[Route handlers](#route)** - modules that are route handlers, like static servers
  - **[Templates](#templates)** - minimalist templating systems
+ - **[Validators](#validators)** - modules that do HTTP body validation
  - **[Sessions](#sessions)** - modules that associate sessions with a request
  - **[Modules](#modules)** - general modules for web servers.
 
@@ -106,6 +107,19 @@ as it's pure javascript.
 
 `consolidate` is a large wrapper around many popular templating languages that exposes the same API
 for each templating language.
+
+<a name="validators"></a>
+## Validators
+
+### [validate-form](https://github.com/raynos/validate-form)
+
+`validate-form` is a validation library that you can use to define a schema (a function) to validate 
+arbitrary objects. `validate-form` is recursively made up of small functions so its really easy to
+add new validation logic.
+
+### [joi](https://github.com/spumko/joi)
+
+`joi` is another validation library. It allows you to define complex schemas using a chaining syntax.
 
 <a name="sessions"></a>
 ## Sessions
