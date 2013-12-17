@@ -36,6 +36,10 @@ finds the correct route handler for any given url.
 `http-methods` is like a router but instead of routing on `req.url` it routes on the `req.method`. You
 can easily create a single route handler that dispatches to different functions based on method.
 
+### [egress](https://github.com/isaacbw/node-egress)
+
+A "pragmatic router," `egress` is uniquely designed for tree-like routing tables. It can be used on its own or as Connect middleware. 
+
 <a name="request"></a>
 ## Request modules
 
