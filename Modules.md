@@ -138,7 +138,7 @@ a `req`/`res` pair. It will handle managing your session id & cookies for you.
 `level-session` is a levelDB backed session library. It creates an asynchronous session interface 
 based upon a `req`/`res` pair. It will handle managing your session id & cookies for you.
 
-### [generic-session](https://github.com/rvagg/generic-session)
+### [generic-session](https://github.com/rvagg/node-generic-session)
 
 `generic-session` is like `redsess` & `level-session` but has a `MemoryStore` interface for storing 
 sessions in memory. This is great for tests.
