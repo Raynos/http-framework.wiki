@@ -71,6 +71,10 @@ headers properly on your behalf.
 
 Sends a proper HTTP redirect response to a `res`. 
 
+### [serve-favicon](https://github.com/expressjs/serve-favicon)
+
+Favicon serving middleware. It takes one argument; a `path` to a favicon file or a `Buffer`.
+
 <a name="route"></a>
 ## Route handlers
 
