@@ -75,6 +75,10 @@ Sends a proper HTTP redirect response to a `res`.
 
 Favicon serving middleware.
 
+### [serve-file-download](https://github.com/ghostsnstuff/serve-file-download)
+
+Sets appropriate content-disposition header and pipes data to `res`.
+
 <a name="route"></a>
 ## Route handlers
 
