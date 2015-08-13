@@ -133,6 +133,11 @@ add new validation logic.
 
 `joi` is another validation library. It allows you to define complex schemas using a chaining syntax.
 
+### [is-my-json-valid](https://github.com/mafintosh/is-my-json-valid)
+
+A [JSONSchema](http://json-schema.org/) validator that uses code generation
+to be extremely fast.
+
 <a name="sessions"></a>
 ## Sessions
 
@@ -163,6 +168,11 @@ the password a second time with the salt to check hashes. This is great for a `/
 
 `config-chain` makes it easy to load configuration from anywhere. This is a great way of setting up
 a cascading config system for your production web server.
+
+### [static-config](https://github.com/Raynos/static-config)
+
+Config loader for static application configuration. It has an accessible api to set up a rigid
+cascading config loader that can be modified to sanely integrate with tests.
 
 ### [error](https://github.com/Raynos/error)
 
