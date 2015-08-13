@@ -135,8 +135,8 @@ add new validation logic.
 
 ### [is-my-json-valid](https://github.com/mafintosh/is-my-json-valid)
 
-A [JSONSchema](http://json-schema.org/) validator that uses code generation
-to be extremely fast.
+`is-my-json-valid` is a [JSONSchema](http://json-schema.org/) validator
+that uses code generation to be extremely fast.
 
 <a name="sessions"></a>
 ## Sessions
@@ -171,8 +171,9 @@ a cascading config system for your production web server.
 
 ### [static-config](https://github.com/Raynos/static-config)
 
-Config loader for static application configuration. It has an accessible api to set up a rigid
-cascading config loader that can be modified to sanely integrate with tests.
+`static-config` is a config loader for static application configuration. 
+It has an accessible api to set up a rigid cascading config loader that
+can be modified to sanely integrate with tests.
 
 ### [error](https://github.com/Raynos/error)
 
