@@ -178,3 +178,7 @@ can be modified to sanely integrate with tests.
 ### [error](https://github.com/Raynos/error)
 
 `error` makes it easy to create re-usable errors that contain meta information about what went wrong.
+
+### [bole](https://github.com/rvagg/bole)
+
+`bole` is a tiny flexible JSON logger that outputs [ndjson](http://ndjson.org/).
